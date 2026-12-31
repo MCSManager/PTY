@@ -1,8 +1,6 @@
 module github.com/MCSManager/pty
 
-go 1.21
-
-toolchain go1.22.6
+go 1.25.0
 
 require (
 	github.com/Microsoft/go-winio v0.6.2
@@ -11,7 +9,7 @@ require (
 	github.com/zijiren233/go-colorable v0.0.0-20230930131441-997304c961cb
 	github.com/zijiren233/stream v0.5.2
 	golang.org/x/term v0.23.0
-	golang.org/x/text v0.17.0
+	golang.org/x/text v0.39.0
 )
 
 require (
